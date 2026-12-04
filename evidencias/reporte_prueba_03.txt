@@ -1,0 +1,47 @@
+=================================================================
+UPN CARGO S.A.C.
+REPORTE DE OPTIMIZACIÓN LOGÍSTICA
+Evaluación Final - Grupo 6
+=================================================================
+Fecha: 03/12/2026 00:40:47
+
+1. OPTIMIZACIÓN DE CARGA - MOCHILA 0/1
+-----------------------------------------------------------------
+Capacidad del vehículo: 150 kg
+Peso seleccionado: 150 kg
+Capacidad restante: 0 kg
+Beneficio máximo: S/ 2,750
+Utilización: 100.00%
+
+Mercancías seleccionadas:
+- Laptops: 40 kg | S/ 800
+- Monitores: 30 kg | S/ 450
+- Impresoras: 50 kg | S/ 900
+- Accesorios: 20 kg | S/ 350
+- Tablets: 10 kg | S/ 250
+
+Operaciones: 755
+Tiempo de cálculo: 0.000209 s
+Complejidad temporal: O(nW)
+Complejidad espacial: O(nW)
+
+2. OPTIMIZACIÓN DE RUTAS - DIJKSTRA
+-----------------------------------------------------------------
+Origen: Ica
+Destino: Cusco
+Ruta óptima: Ica -> Abancay -> Cusco
+Distancia mínima: 950 km
+Ciudades procesadas: 5
+Comparaciones: 16
+Actualizaciones: 6
+Tiempo de cálculo: 0.000025 s
+Sin conexión directa para calcular el ahorro.
+
+3. CONCLUSIÓN
+-----------------------------------------------------------------
+La programación dinámica maximiza el beneficio de las mercancías sin exceder la capacidad.
+Dijkstra determina la ruta de menor distancia hacia el destino seleccionado.
+
+Datos y distancias simulados para fines académicos.
+La solución optimiza por separado carga y distancia; no incorpora costos de combustible ni múltiples destinos.
+=================================================================
