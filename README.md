@@ -7,7 +7,7 @@ Universidad Privada del Norte (UPN)
 
 Curso: Análisis de Algoritmos y Estrategias de Programación
 
-Evaluación Final - Grupo 6
+Evaluación Final - Grupo 8
 
 ## Integrantes
 

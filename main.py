@@ -2,7 +2,7 @@
 """
 UPN CARGO S.A.C.
 Sistema de Optimización Logística
-Evaluación Final - Grupo 6
+Evaluación Final - Grupo 8
 
 Técnicas:
 1. Programación dinámica - Mochila 0/1
@@ -1148,7 +1148,7 @@ class SistemaLogistico:
             "=" * 65,
             "UPN CARGO S.A.C.",
             "REPORTE DE OPTIMIZACIÓN LOGÍSTICA",
-            "Evaluación Final - Grupo 6",
+            "Evaluación Final - Grupo 8",
             "=" * 65,
 
             f'Fecha: {datetime.now():%d/%m/%Y %H:%M:%S}',
